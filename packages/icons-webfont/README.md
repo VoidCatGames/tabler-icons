@@ -1,7 +1,13 @@
 # Tabler Icons Webfont
 
 <p align="center">
-  <a href="https://tabler.io/icons?ref=tabler-icons-readme"><img src="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-package-webfont.png" alt="Tabler Icons" width="838"></a>
+  <a href="https://tabler.io/icons?ref=tabler-icons-readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-package-webfont-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-package-webfont.png">
+      <img src="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-package-webfont.png" alt="Tabler Icons" width="838">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -9,20 +15,18 @@
 </p>
 
 <p align="center">
-  <a href="https://tabler.io/icons"><strong>Browse all icons at tabler.io &rarr;</strong></a>
-</p>
-
-<p align="center">
-  <a href="https://www.npmjs.com/package/@tabler/icons-webfont"><img src="https://img.shields.io/npm/v/@tabler/icons-webfont" alt="Latest release"></a>
-  <a href="https://github.com/tabler/tabler-icons/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/@tabler/icons-webfont.svg" alt="License"></a>
+  <a href="https://tabler.io/icons">Browse icons</a> ·
+  <a href="https://tabler.io/docs/icons">Documentation</a> ·
+  <a href="https://www.npmjs.com/package/@tabler/icons-webfont">npm</a> ·
+  <a href="https://github.com/tabler/tabler-icons/releases">Releases</a>
 </p>
 
 ## Sponsors
 
-**If you want to support our project and help us grow it, you can [become a sponsor on GitHub](https://github.com/sponsors/codecalm) or [donate on PayPal](https://paypal.me/codecalm).**
+If you want to support our project and help us grow it, you can [become a sponsor on GitHub](https://github.com/sponsors/codecalm) or [donate on PayPal](https://paypal.me/codecalm).
 
 <a href="https://github.com/sponsors/codecalm">
-  <img src="https://cdn.jsdelivr.net/gh/tabler/sponsors@latest/sponsors.svg" alt="Tabler sponsors">
+  <img src="https://raw.githubusercontent.com/tabler/sponsors/main/sponsors.svg" alt="Tabler sponsors">
 </a>
 
 ## Installation
@@ -39,8 +43,6 @@ yarn add @tabler/icons-webfont
 pnpm add @tabler/icons-webfont
 ```
 
-You can also [download the latest release from GitHub](https://github.com/tabler/tabler-icons/releases).
-
 ## Usage
 
 Include one of the stylesheets from the `dist` directory:
@@ -55,7 +57,7 @@ Include one of the stylesheets from the `dist` directory:
 | `tabler-icons-200-outline.css` | Outline | 1 |
 | `tabler-icons-filled.css` | Filled | – |
 
-Minified variants with the `.min.css` suffix and SCSS sources are included as well. Font files are located in `dist/fonts`.
+Minified files with the `.min.css` suffix and SCSS sources are included as well. Font files are located in `dist/fonts`.
 
 ```html
 <link rel="stylesheet" href="path/to/tabler-icons.min.css">
@@ -105,7 +107,7 @@ content: $ti-icon-brand-tabler;
 
 ### Font loading
 
-The font is split into chunks: one with the most popular icons and one per icon category (`dist/fonts/tabler-icons.<chunk>.woff2`). The filled font, which is much smaller, has only two: the popular icons and the rest. The font with both variants (`tabler-icons.css`) has the chunks of both, the filled ones prefixed with `filled-`. Each chunk has its own `unicode-range`, so the browser downloads only the chunks with icons shown on the page.
+The font is split into chunks: one with the most popular icons and one per icon category (`dist/fonts/tabler-icons.<chunk>.woff2`). The filled font, which is much smaller, has only two: the popular icons and the rest. The font with both icon types (`tabler-icons.css`) has the chunks of both, the filled ones prefixed with `filled-`. Each chunk has its own `unicode-range`, so the browser downloads only the chunks with icons shown on the page.
 
 To load the whole font from a single file instead, set `$ti-font-split` before importing the SCSS source:
 
